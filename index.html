@@ -1,0 +1,145 @@
+<!<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ya Hauwa Adamu - Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 30px;
+      background: linear-gradient(to right, #a18cd1, #fbc2eb);
+      color: white;
+    }
+    .avatar-container {
+      position: relative;
+      width: 150px;
+      height: 150px;
+      margin: 0 auto;
+    }
+    .halo {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.4);
+      animation: breathe 3s ease-in-out infinite;
+    }
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); opacity: 0.4; }
+      50% { transform: scale(1.2); opacity: 0.8; }
+    }
+    svg {
+      position: relative;
+      z-index: 1;
+      border-radius: 50%;
+    }
+    main {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      border-bottom: 2px solid #eee;
+      padding-bottom: 5px;
+      margin-top: 20px;
+    }
+    .contact a {
+      display: inline-block;
+      padding: 8px 12px;
+      background: #a18cd1;
+      color: white;
+      border-radius: 4px;
+      text-decoration: none;
+      margin-right: 8px;
+    }
+    .contact a:hover {
+      background: #6c4fb1;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      background: #f4f4f4;
+      margin-bottom: 8px;
+      padding: 10px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="avatar-container">
+      <div class="halo"></div>
+      <!-- Simple SVG Avatar -->
+      <svg width="150" height="150" viewBox="0 0 150 150">
+        <circle cx="75" cy="75" r="75" fill="#fbc2eb"/>
+        <circle cx="75" cy="55" r="25" fill="#fff"/>
+        <rect x="45" y="85" width="60" height="40" fill="#fff" rx="10"/>
+      </svg>
+    </div>
+    <h1>Ya Hauwa Adamu</h1>
+    <p>Registered Community Health Practitioner (RCHP)</p>
+    <div class="contact">
+      <a href="mailto:info@example.com">Email Me</a>
+      <a href="https://wa.me/2348163236837">WhatsApp Me</a>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Profile & Bio</h2>
+      <p><strong>Current School/College:</strong> Alma'arif College Of Nursing Midwifery And Health Sciences</p>
+      <p><strong>Course:</strong> Community Health Extension Workers (CHEW)</p>
+      <p><strong>Expected Graduation Year:</strong> 30/08/2025</p>
+      <p><strong>Short Bio:</strong> Passionate healthcare student dedicated to improving community health through prevention, education, and compassionate care. Skilled in clinical procedures and patient communication.</p>
+      <p><strong>Career Goals:</strong> To become a leader in community healthcare, focusing on maternal and child health, and advocating for better access to quality healthcare in underserved regions.</p>
+    </section>
+
+    <section>
+      <h2>Academic Achievements</h2>
+      <ul>
+        <li>Diploma in Community Health (in progress)</li>
+        <li>Certificate in Basic Life Support (BLS)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Portfolio</h2>
+      <h3>Research Projects</h3>
+      <ul>
+        <li><strong>“Improving Maternal Health Outcomes in Rural Communities”</strong> – Conducted surveys and developed intervention strategies. <em>(Jan 2025)</em></li>
+      </ul>
+
+      <h3>Volunteer Work</h3>
+      <ul>
+        <li><strong>Community Health Volunteer</strong> – Alma'arif Outreach Program (Nov 2024)</li>
+      </ul>
+
+      <h3>Certifications</h3>
+      <ul>
+        <li>First Aid & CPR</li>
+        <li>BLS (Basic Life Support)</li>
+      </ul>
+
+      <h3>Practical Experience</h3>
+      <ul>
+        <li>Clinical Rotation – Primary Health Centre, Kano (Aug 2024)</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
